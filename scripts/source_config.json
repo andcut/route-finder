@@ -1,0 +1,16 @@
+{
+  "airports_url": "https://ourairports.com/data/airports.csv",
+  "countries_url": "https://ourairports.com/data/countries.csv",
+  "routes_provider": "opensky_samples",
+  "routes_list_url": "https://s3.opensky-network.org/data-samples",
+  "routes_prefix": "flights/flight_sample_",
+  "routes_url_template": "https://s3.opensky-network.org/data-samples/flights/flight_sample_{date}.csv.gz",
+  "routes_date_format": "%Y-%m-%d",
+  "routes_format": "csv",
+  "routes_glob": "data/raw/routes/*.csv.gz",
+  "routes_origin_field": "estdepartureairport",
+  "routes_destination_field": "estarrivalairport",
+  "available_months": [],
+  "max_origins_per_destination": 500,
+  "routes_source": "OpenSky Network data samples (flightlist)"
+}

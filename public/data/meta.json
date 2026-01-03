@@ -1,0 +1,9 @@
+{
+  "window": "2022-09",
+  "generated_at": "2026-01-03T19:24:43+00:00",
+  "airports_count": 12514,
+  "routes_count": 258942,
+  "source": "OpenSky Network data samples (flightlist)",
+  "days_present": 30,
+  "days_expected": 30
+}
